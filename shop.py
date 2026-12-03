@@ -1,0 +1,2 @@
+print("\nBUY THIS LIKE IT'S BLACK FRIDAY!")
+
